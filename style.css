@@ -175,7 +175,7 @@
     display: inline-block;
 }
 body{
-    background-image: url("/images/background.jpg");
+    background-image: url("images/background.jpg");
     height: 100vh;
     background-position: center;
     background-repeat: no-repeat;
